@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated_at": 1795852040,
+  "generated_at": 1795896145,
   "domains": [
+    {
+      "domain": "agen108-slot.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
     {
       "domain": "agenjudionline01.com",
       "total": 0,
@@ -209,6 +218,17 @@
       "checked_at": 1794655987
     },
     {
+      "domain": "bd-jackpot-guru.com",
+      "total": 1,
+      "uuids": [
+        "019f2262-cc22-70dd-aba6-02738b2e9870"
+      ],
+      "first_uuid": "019f2262-cc22-70dd-aba6-02738b2e9870",
+      "first_url": "https://www.bd-jackpot-guru.com/",
+      "first_scanned": "2026-07-02T10:32:17.461Z",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "bdgslot.org",
       "total": 0,
       "uuids": [],
@@ -400,6 +420,24 @@
       "first_url": "https://betzillocasino.ink/",
       "first_scanned": "2026-10-30T02:36:42.972Z",
       "checked_at": 1794655987
+    },
+    {
+      "domain": "casino-007-11.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
+      "domain": "casino-2742.ph",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "casino-34711.lol",
@@ -812,6 +850,15 @@
       "checked_at": 1794581468
     },
     {
+      "domain": "cpcalendars.bandar80gacor.world",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "cpcalendars.link.ayuslotamp.com",
       "total": 0,
       "uuids": [],
@@ -1031,6 +1078,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795595531
+    },
+    {
+      "domain": "doc.pokerdom-casino-plays0.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "docker.7kcasino-gji.top",
@@ -1298,6 +1354,15 @@
       "checked_at": 1794833499
     },
     {
+      "domain": "err.platinumcasino-slots.info",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "eslot99a.com",
       "total": 1,
       "uuids": [
@@ -1498,6 +1563,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794655987
+    },
+    {
+      "domain": "freshdesk.3527.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "friendscasino-uk.com",
@@ -1773,6 +1847,15 @@
       "checked_at": 1794655987
     },
     {
+      "domain": "iip.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "imap.tmp.3802.casino",
       "total": 0,
       "uuids": [],
@@ -1903,6 +1986,28 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795288627
+    },
+    {
+      "domain": "jjf.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145,
+      "scan_uuid": "01a223bd-70e9-7541-a506-2ddd5d03422a",
+      "scan_status": "done",
+      "scan_title": "Attention Required! | Cloudflare",
+      "scan_page_url": "https://jjf.casino/",
+      "scan_http_status": 403,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a223bd-70e9-7541-a506-2ddd5d03422a.png",
+      "scan_contacted": [
+        "jjf.casino"
+      ],
+      "scan_dom_snippet": "Attention Required! | Cloudflare Please enable cookies. Sorry, you have been blocked You are unable to access jjf.casino Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. What can I do to resolve this? You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page. Cloudflare Ray ID: a61bf3893d12be94 • Your IP: Click to reveal 2001:ac8:37:300:1012:c264:2103:15e2 • Performance & security by Cloudflare",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1795895963
     },
     {
       "domain": "jogosdecasinosonline.com",
@@ -2143,6 +2248,15 @@
       "checked_at": 1794833499
     },
     {
+      "domain": "kinghillscasino.live",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "kingmakercasino.io",
       "total": 0,
       "uuids": [],
@@ -2338,6 +2452,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795559308
+    },
+    {
+      "domain": "lgogacor-shifatcreations.pages.dev",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "library.riobetcasino-aqs.top",
@@ -2753,6 +2876,15 @@
       "checked_at": 1794833499
     },
     {
+      "domain": "millionercasino-3.pages.dev",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "miraxcasino.casino.cori.infofozzzzzz.com",
       "total": 0,
       "uuids": [],
@@ -2807,6 +2939,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795728740
+    },
+    {
+      "domain": "moodle.4180.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "mpo007-gacor.link",
@@ -2953,6 +3094,15 @@
       "checked_at": 1795559308
     },
     {
+      "domain": "ngo889gacor.art",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "nika-casino900.com",
       "total": 0,
       "uuids": [],
@@ -3023,6 +3173,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795288627
+    },
+    {
+      "domain": "novajackpot-hu.hu.net",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "np-rtp-201-ext-rp-vip.cisco.com",
@@ -3552,6 +3711,15 @@
       "checked_at": 1795094157
     },
     {
+      "domain": "qa.pinco-casinos-site.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "quick-sloth-2934.chatgpt.site",
       "total": 0,
       "uuids": [],
@@ -4033,6 +4201,37 @@
       "checked_at": 1794655987
     },
     {
+      "domain": "udintogel-x-obraltoto-033.usedmodularscanada.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
+      "domain": "ume.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145,
+      "scan_uuid": "01a223be-040c-72f8-855a-e9b3192478db",
+      "scan_status": "done",
+      "scan_title": "Attention Required! | Cloudflare",
+      "scan_page_url": "https://ume.casino/",
+      "scan_http_status": 403,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a223be-040c-72f8-855a-e9b3192478db.png",
+      "scan_contacted": [
+        "ume.casino"
+      ],
+      "scan_dom_snippet": "Attention Required! | Cloudflare Please enable cookies. Sorry, you have been blocked You are unable to access ume.casino Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. What can I do to resolve this? You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page. Cloudflare Ray ID: a61bf473ffc1565e • Your IP: Click to reveal 149.88.27.87 • Performance & security by Cloudflare",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1795896000
+    },
+    {
       "domain": "unionjackpots23.live",
       "total": 1,
       "uuids": [
@@ -4220,6 +4419,15 @@
       "first_url": "https://wb403slot.best/",
       "first_scanned": "2026-07-12T18:44:17.272Z",
       "checked_at": 1795559308
+    },
+    {
+      "domain": "web.online-casino-melbet1.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "web02.vodka--casino.ru",
@@ -4619,6 +4827,15 @@
       "checked_at": 1795559308
     },
     {
+      "domain": "www.costacasino.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "www.devilfish-casino.pl",
       "total": 0,
       "uuids": [],
@@ -4725,6 +4942,36 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795728740
+    },
+    {
+      "domain": "www.judithtamarahdesign.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145,
+      "scan_uuid": "01a223bc-c64e-755a-9ad9-de50663ca383",
+      "scan_status": "done",
+      "scan_title": "Judith Tamarah Design",
+      "scan_page_url": "https://judithtamarah.com/password",
+      "scan_http_status": 200,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a223bc-c64e-755a-9ad9-de50663ca383.png",
+      "scan_contacted": [
+        "judithtamarah.com",
+        "cdn.shopify.com",
+        "otlp-http-production.shopifysvc.com",
+        "omnisnippet1.com",
+        "shop.app",
+        "forms.soundestlink.com",
+        "o511301.ingest.us.sentry.io",
+        "wt.omnisendlink.com",
+        "www.judithtamarahdesign.com"
+      ],
+      "scan_dom_snippet": "Judith Tamarah Design Skip to content Enter using password Enter store using password: Your password Enter Are you the store owner? Log in here All Space is Sacred Space Home Space and Work Space for Transformational Healing Email This shop will be powered by Are you the store owner? Log in here Opens in a new window.",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1795895925
     },
     {
       "domain": "www.kushplay1000.casino",
@@ -5150,6 +5397,24 @@
       "scan_scanned_at": 1795419143
     },
     {
+      "domain": "www.vietquest168.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
+      "domain": "www.waktushienslot.pro",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
+    },
+    {
       "domain": "www.webjudicial.com",
       "total": 1,
       "uuids": [
@@ -5349,6 +5614,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795728740
+    },
+    {
+      "domain": "yumacasino.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1795896145
     },
     {
       "domain": "zgs.casino",
