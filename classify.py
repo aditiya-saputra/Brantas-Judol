@@ -69,6 +69,11 @@ DEFAULT_BLOCK_THRESHOLD = 80
 DEFAULT_ALLOW_THRESHOLD = 20
 DEFAULT_LINKS = 10
 
+# FP hardening: blokir baru jika skor sudah tinggi DAN bukti cukup. Dampak:
+# menurunkan false positives, tapi bisa menaikkan review. Upsize dengan
+# --fp-evidence-min bila tekanan penambang data lebih besar daripada FP.
+DEFAULT_FP_EVIDENCE_MIN = 2
+
 def _is_shared_host(domain: str) -> bool:
     return domain.lower().endswith((
         ".pages.dev", ".workers.dev", ".vercel.app",
@@ -447,13 +452,16 @@ def decide(
     block_threshold: int,
     allow_threshold: int,
     domain: str = "",
+    links: Optional[list[str]] = None,
+    fp_evidence_min: int = DEFAULT_FP_EVIDENCE_MIN,
 ) -> str:
+    links = links or []
     if _is_shared_host(domain):
-        # Satu hasil model tidak cukup untuk memblokir seluruh platform bersama;
-        # kirim ke review, jangan ke blocklist otomatis.
         if score >= block_threshold:
             return "review"
     if score >= block_threshold:
+        if len(links) < fp_evidence_min:
+            return "review"
         return "blocklist"
     if score <= allow_threshold:
         return "whitelist"
@@ -480,7 +488,13 @@ def write_outputs(
 
     for row in rows:
         domain = row["domain"].strip().lower()
-        target = decide(row["score"], block_threshold, allow_threshold, domain)
+        target = decide(
+            row["score"],
+            block_threshold,
+            allow_threshold,
+            domain,
+            links=row.get("links") or [],
+        )
         for name in buckets:
             buckets[name].discard(domain)
         buckets[target].add(domain)
@@ -635,7 +649,7 @@ def main(argv: Optional[list[str]] = None) -> int:
             rows.append(row)
             print(
                 f"  [{index}/{len(sample)}] {domain}: {row['score']}/100 "
-                f"-> {decide(row['score'], args.block_threshold, args.allow_threshold)}"
+                f"-> {decide(row['score'], args.block_threshold, args.allow_threshold, domain, links)}"
                 f"{'' if links else ' (tanpa bukti urlscan)'}"
             )
             if index < len(sample) and args.sleep > 0:

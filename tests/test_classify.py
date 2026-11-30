@@ -14,6 +14,7 @@ import probe
 RealClient = httpx.Client
 
 DOMAINS = ["a.com", "b.com"]
+EVID = ["https://urlscan.io/result/u1", "https://urlscan.io/result/u2"]
 
 # --------------------------------------------------------------------------
 # keputusan ambang
@@ -31,19 +32,27 @@ DOMAINS = ["a.com", "b.com"]
         (0, "whitelist"),
     ],
 )
+
+
 def test_decide_uses_grey_zone(score, expected):
-    assert classify.decide(score, 80, 20) == expected
+    assert classify.decide(score, 80, 20, "x.com", EVID) == expected
+
 
 
 def test_decide_respects_custom_thresholds():
-    assert classify.decide(95, 90, 10) == "blocklist"
-    assert classify.decide(89, 90, 10) == "review"
-    assert classify.decide(11, 90, 10) == "review"
+    assert classify.decide(95, 90, 10, "x.com", EVID) == "blocklist"
+    assert classify.decide(89, 90, 10, "x.com", EVID) == "review"
+    assert classify.decide(11, 90, 10, "x.com", EVID) == "review"
 
 
 def test_shared_host_high_score_requires_manual_review():
-    assert classify.decide(99, 80, 20, "slot-gacor.pages.dev") == "review"
-    assert classify.decide(99, 80, 20, "slot-gacor.example.com") == "blocklist"
+    assert classify.decide(99, 80, 20, "slot-gacor.pages.dev", EVID) == "review"
+    assert classify.decide(99, 80, 20, "slot-gacor.example.com", EVID) == "blocklist"
+
+
+def test_high_score_without_enough_evidence_goes_to_review():
+    assert classify.decide(99, 80, 20, "x.com", ["u1"]) == "review"
+    assert classify.decide(99, 80, 20, "x.com", []) == "review"
 
 
 # --------------------------------------------------------------------------
@@ -401,17 +410,17 @@ def test_search_scans_empty_when_no_results():
 
 def test_write_outputs_buckets_by_threshold(tmp_path):
     rows = [
-        {"domain": "block.com", "score": 95},
-        {"domain": "allow.com", "score": 5},
-        {"domain": "review.com", "score": 55},
-        {"domain": "block.com", "score": 99},  # duplikat harus dedup
+        {"domain": "block.com", "score": 95, "links": []},
+        {"domain": "block.fp.com", "score": 95, "links": ["u1", "u2"]},
+        {"domain": "allow.com", "score": 5, "links": []},
+        {"domain": "review.com", "score": 55, "links": []},
     ]
     counts = classify.write_outputs(rows, tmp_path, 80, 20)
 
-    assert counts == {"blocklist": 1, "whitelist": 1, "review": 1}
-    assert (tmp_path / "blocklist.txt").read_text() == "block.com\n"
+    assert counts == {"blocklist": 1, "whitelist": 1, "review": 2}
+    assert (tmp_path / "blocklist.txt").read_text() == "block.fp.com\n"
     assert (tmp_path / "whitelist.txt").read_text() == "allow.com\n"
-    assert (tmp_path / "review.txt").read_text() == "review.com\n"
+    assert (tmp_path / "review.txt").read_text() == "block.com\nreview.com\n"
 
 
 def test_write_outputs_creates_empty_files(tmp_path):
@@ -477,9 +486,10 @@ def test_main_writes_three_files(tmp_path, monkeypatch):
 
     assert code == 0
     out = tmp_path / "out"
-    assert (out / "blocklist.txt").read_text() == "a.com\n"
+    # Skor tinggi tapi tanpa bukti cukup otomatis jadi review (hardening FP).
+    assert (out / "blocklist.txt").read_text() == ""
     assert (out / "whitelist.txt").read_text() == ""
-    assert (out / "review.txt").read_text() == ""
+    assert (out / "review.txt").read_text() == "a.com\n"
 
 
 def test_main_reads_evidence_from_probe_json(tmp_path, monkeypatch, capsys):
