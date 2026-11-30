@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated_at": 1795984358,
+  "generated_at": 1796026618,
   "domains": [
+    {
+      "domain": "admin-prod.7194.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
     {
       "domain": "afslotamp.com",
       "total": 0,
@@ -234,6 +243,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794655987
+    },
+    {
+      "domain": "backup.vodka-casino-registration.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "bbslot.com",
@@ -610,6 +628,15 @@
       "checked_at": 1795642995
     },
     {
+      "domain": "casino-heypokies.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "casino-izzi-ppromo.club",
       "total": 0,
       "uuids": [],
@@ -787,6 +814,15 @@
       "checked_at": 1795094157
     },
     {
+      "domain": "casino1276.cyou",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "casino1550.cfd",
       "total": 0,
       "uuids": [],
@@ -897,6 +933,15 @@
       "checked_at": 1794655987
     },
     {
+      "domain": "casinoflagman109.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "casinonearme.ai",
       "total": 0,
       "uuids": [],
@@ -904,6 +949,24 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794655987
+    },
+    {
+      "domain": "casinowazamba.pl",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
+      "domain": "conference.mostbet-casino-k0n.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "console.yard-free-casino.ru",
@@ -940,6 +1003,26 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795896145
+    },
+    {
+      "domain": "cpcalendars.eyeslot.org",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618,
+      "scan_uuid": "01a22b83-ba3a-7658-9df8-6d0527416da5",
+      "scan_status": "done",
+      "scan_page_url": "https://cpcalendars.eyeslot.org/",
+      "scan_http_status": 401,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a22b83-ba3a-7658-9df8-6d0527416da5.png",
+      "scan_contacted": [
+        "cpcalendars.eyeslot.org"
+      ],
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1796026398
     },
     {
       "domain": "cpcalendars.link.ayuslotamp.com",
@@ -2497,6 +2580,15 @@
       "scan_scanned_at": 1795419182
     },
     {
+      "domain": "kingslot86.com.ph",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "klavercasinomobiel.nl",
       "total": 0,
       "uuids": [],
@@ -2573,6 +2665,28 @@
       "scan_malicious": false,
       "scan_score": 0,
       "scan_scanned_at": 1795329796
+    },
+    {
+      "domain": "kudoscasino.com.mx",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618,
+      "scan_uuid": "01a22b82-b342-717c-9cf2-45074ebbe473",
+      "scan_status": "done",
+      "scan_title": "kudoscasino.com.mx | 522: Connection timed out",
+      "scan_page_url": "https://kudoscasino.com.mx/",
+      "scan_http_status": 522,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a22b82-b342-717c-9cf2-45074ebbe473.png",
+      "scan_contacted": [
+        "kudoscasino.com.mx"
+      ],
+      "scan_dom_snippet": "kudoscasino.com.mx | 522: Connection timed out Connection timed out Error code 522 Visit cloudflare.com for more information. 2026-11-30 08:12:15 UTC You Browser Working Vancouver Cloudflare Working kudoscasino.com.mx Host Error What happened? The initial connection between Cloudflare's network and the origin web server timed out. As a result, the web page can not be displayed. What can I do? If you're a visitor of this website: Please try again in a few minutes. If you're the owner of this website: Contact your hosting provider letting them know your web server is not completing requests. An Error 522 means that the request was able to connect to your web server, but that the request didn't finish. The most likely cause is that something on your server is hogging resources. Additional troubleshooting information here. Cloudflare Ray ID: a628625acb67c67e • Your IP: Click to reveal 149.22.81.57 • Performance & security by Cloudflare",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1796026358
     },
     {
       "domain": "lab.casino455.buzz",
@@ -2715,6 +2829,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795852040
+    },
+    {
+      "domain": "link.coloksgpslotonline.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "link5.rtpgo55.com",
@@ -2934,6 +3057,15 @@
       "scan_malicious": false,
       "scan_score": 0,
       "scan_scanned_at": 1795419238
+    },
+    {
+      "domain": "macau-togel.pages.dev",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "mahjongawslot777.site",
@@ -3287,6 +3419,15 @@
       "checked_at": 1794655987
     },
     {
+      "domain": "myportal.kent-casino-win.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "mystakescasino-co-uk-88448.pages.dev",
       "total": 0,
       "uuids": [],
@@ -3494,6 +3635,15 @@
       "checked_at": 1795896145
     },
     {
+      "domain": "novoline-slots.auto-locksmith.xyz",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "np-rtp-201-ext-rp-vip.cisco.com",
       "total": 0,
       "uuids": [],
@@ -3626,6 +3776,15 @@
       "checked_at": 1795288627
     },
     {
+      "domain": "olimp.0949.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "omgslot.world",
       "total": 0,
       "uuids": [],
@@ -3669,6 +3828,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795179577
+    },
+    {
+      "domain": "onlinecasino-bonus.de",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "onlinecasino.bet",
@@ -3819,6 +3987,16 @@
       "checked_at": 1795329976
     },
     {
+      "domain": "partycasinosuk.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618,
+      "scan_pending_uuid": "01a22b84-4e91-72cd-abda-182681277729"
+    },
+    {
       "domain": "parunten-slotroyal99.pages.dev",
       "total": 0,
       "uuids": [],
@@ -3947,6 +4125,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794744140
+    },
+    {
+      "domain": "playtorocasino.ca",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "pokerstarscasino.bet.qa-dev-pr16150-fe.starsweb.io",
@@ -4430,6 +4617,15 @@
       "checked_at": 1794744140
     },
     {
+      "domain": "slotku.cfd",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "slotmachinenearme.top",
       "total": 0,
       "uuids": [],
@@ -4464,6 +4660,24 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794655987
+    },
+    {
+      "domain": "slotskc.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
+      "domain": "slottica-chile-casino.pages.dev",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "snatch-casino-nz18.site",
@@ -4983,6 +5197,15 @@
       "checked_at": 1795419383
     },
     {
+      "domain": "wincraft.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "wiocasinoyorumcom1.xyz",
       "total": 0,
       "uuids": [],
@@ -5150,6 +5373,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795179577
+    },
+    {
+      "domain": "www.beta-login.ramenbet-casino-0zap6.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "www.bizzo-casino-australia.com",
@@ -5972,6 +6204,15 @@
       "checked_at": 1795179577
     },
     {
+      "domain": "wwwslotgame4121.ph",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
+    },
+    {
       "domain": "x75casino.com.br",
       "total": 0,
       "uuids": [],
@@ -6002,6 +6243,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795814279
+    },
+    {
+      "domain": "yepcasino-bg.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796026618
     },
     {
       "domain": "ygj.casino",
