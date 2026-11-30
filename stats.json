@@ -1,6 +1,6 @@
 {
-  "ct_entries_scanned": 48467703324,
-  "domains_listed": 121017,
+  "ct_entries_scanned": 200000,
+  "domains_listed": 121537,
   "ct_logs_monitored": 27,
-  "last_updated": 1795985543
+  "last_updated": 1796028790
 }
