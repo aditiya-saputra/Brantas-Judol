@@ -90,11 +90,30 @@ def load_candidates(path: str) -> list[str]:
 
 
 def pick_sample(domains: list[str], limit: int, seed: int) -> list[str]:
-    """Ambil sampel deterministik supaya run yang sama menghasilkan himpunan sama."""
+    """Ambil sampel deterministik; seed yang berubah merotasi domain antar-run."""
     if limit >= len(domains):
         return list(domains)
     rng = random.Random(seed)
     return rng.sample(domains, limit)
+
+
+def rotating_seed(base_seed: int, epoch: Optional[int] = None) -> int:
+    """Seed stabil selama satu periode 6 jam, berubah pada periode berikutnya."""
+    if epoch is None:
+        epoch = int(time.time() // (6 * 60 * 60))
+    return base_seed + epoch
+
+
+def unchecked_candidates(domains: list[str], ledger: dict[str, dict]) -> list[str]:
+    """Pilih domain yang belum punya scan (selesai maupun pending) di ledger.
+
+    `checked_at` tidak dipakai karena hanya menandai pencarian, sementara scan
+    baru bisa tersedia pada run berikutnya. Domain yang sudah punya scan dilewati
+    agar kuota scan tidak terbuang mengulang domain yang sama.
+    """
+    return [d for d in domains
+            if not ((ledger.get(d) or {}).get("scan_uuid")
+                    or (ledger.get(d) or {}).get("scan_pending_uuid"))]
 
 
 def _fetch_results(
@@ -674,6 +693,11 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="tampilkan status kuota API lalu keluar",
     )
     parser.add_argument(
+        "--rotate-seed",
+        action="store_true",
+        help="ganti seed tiap 6 jam sehingga sampel berbeda antar run",
+    )
+    parser.add_argument(
         "--merge-out",
         help=(
             "ledger bukti yang di-commit ke repo; hasil run ini digabung "
@@ -701,7 +725,9 @@ def main(argv: Optional[list[str]] = None) -> int:
         print(f"[fatal] {args.domains} kosong", file=sys.stderr)
         return 1
 
-    sample = pick_sample(domains, args.limit, args.seed)
+    existing: dict[str, dict] = load_evidence(args.merge_out) if args.merge_out else {}
+    seed = rotating_seed(args.seed) if args.rotate_seed else args.seed
+    sample = pick_sample(domains, args.limit, seed)
     print(
         f"kandidat: {len(domains)} | diperiksa: {len(sample)} | "
         f"size: {args.size} | jeda: {args.sleep:.0f}s"
@@ -731,7 +757,6 @@ def main(argv: Optional[list[str]] = None) -> int:
 
     # Domain yang sudah pernah kita scan sendiri tidak perlu di-scan lagi --
     # baca ledger dulu supaya kuota tidak terbuang untuk domain yang sama.
-    existing: dict[str, dict] = load_evidence(args.merge_out) if args.merge_out else {}
     submit_budget = max(0, args.max_submit) if args.submit_scan else 0
     if args.submit_scan and not api_key:
         # Endpoint scan butuh API key dengan scope write. Tanpa key, search

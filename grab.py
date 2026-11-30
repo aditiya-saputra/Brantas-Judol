@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import json
 import re
 import sqlite3
 import sys
@@ -715,6 +716,14 @@ def run(cfg: argparse.Namespace) -> int:
         client.close()
 
     elapsed = time.monotonic() - started
+    state = {"entries": stats["entries"], "written": stats["written"],
+             "parse_fail": stats["parse_fail"], "elapsed": elapsed}
+    try:
+        with open(cfg.state, "w", encoding="utf-8") as f:
+            json.dump(state, f, indent=2)
+    except OSError as exc:
+        print(f"[warn] gagal tulis state: {exc}", file=sys.stderr)
+
     print(
         f"selesai: entri={stats['entries']} kandidat={stats['written']} "
         f"gagal_parse={stats['parse_fail']} waktu={elapsed:.1f}s"
@@ -757,6 +766,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("--db", default="ct.db", help="path SQLite cursor (default: ct.db)")
     parser.add_argument("--out", default="domain.txt", help="output (default: domain.txt)")
+    parser.add_argument("--state", default="grab-state.json", help="run metrics path")
     parser.add_argument(
         "--max-entries", type=int, default=DEFAULT_MAX_ENTRIES,
         help=f"budget total entri per run (default: {DEFAULT_MAX_ENTRIES})",

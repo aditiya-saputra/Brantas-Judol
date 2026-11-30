@@ -135,6 +135,7 @@ jobs:
             --size "$SIZE" \
             --sleep "$SLEEP" \
             --seed "$SEED" \
+            --rotate-seed \
             --submit-scan \
             --max-submit "$MAX_SUBMIT" \
             --visibility "$VISIBILITY" \

@@ -41,6 +41,11 @@ def test_decide_respects_custom_thresholds():
     assert classify.decide(11, 90, 10) == "review"
 
 
+def test_shared_host_high_score_requires_manual_review():
+    assert classify.decide(99, 80, 20, "slot-gacor.pages.dev") == "review"
+    assert classify.decide(99, 80, 20, "slot-gacor.example.com") == "blocklist"
+
+
 # --------------------------------------------------------------------------
 # prompt: konten tersangka tidak boleh jadi instruksi
 # --------------------------------------------------------------------------
