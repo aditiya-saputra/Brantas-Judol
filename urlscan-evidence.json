@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1796282018,
+  "generated_at": 1796371053,
   "domains": [
     {
       "domain": "1vin-casino.ru",
@@ -10,6 +10,17 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1796282018
+    },
+    {
+      "domain": "455icecasino.com",
+      "total": 1,
+      "uuids": [
+        "01a2237c-8298-7179-b027-9c11e5fed927"
+      ],
+      "first_uuid": "01a2237c-8298-7179-b027-9c11e5fed927",
+      "first_url": "https://455icecasino.com/el",
+      "first_scanned": "2026-11-28T18:48:27.650Z",
+      "checked_at": 1796371053
     },
     {
       "domain": "666slotclubs.live",
@@ -281,6 +292,17 @@
       "checked_at": 1796282018
     },
     {
+      "domain": "amp-situsgacor.pages.dev",
+      "total": 1,
+      "uuids": [
+        "01a21349-c6b1-706d-92ef-9bc733746d2a"
+      ],
+      "first_uuid": "01a21349-c6b1-706d-92ef-9bc733746d2a",
+      "first_url": "https://amp-situsgacor.pages.dev/",
+      "first_scanned": "2026-11-25T15:19:00.638Z",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "ampslot88jpa.biz",
       "total": 1,
       "uuids": [
@@ -438,6 +460,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795419383
+    },
+    {
+      "domain": "bestpayoutcasinosonline.lol",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "bet-mgmcasino.com",
@@ -1065,6 +1096,15 @@
       "checked_at": 1794655987
     },
     {
+      "domain": "casinofever.net",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "casinoflagman109.com",
       "total": 0,
       "uuids": [],
@@ -1090,6 +1130,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1796026618
+    },
+    {
+      "domain": "catcasino761.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "conference.mostbet-casino-k0n.top",
@@ -2315,6 +2364,15 @@
       "checked_at": 1796090444
     },
     {
+      "domain": "hugewin-slot-gates-olympus-alexander-the-great-world-m0mf6.pages.dev",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "ibet-casino.org",
       "total": 1,
       "uuids": [
@@ -2416,6 +2474,15 @@
       "checked_at": 1795595531
     },
     {
+      "domain": "irwincasino-sps9.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "istanbulcasinogiris.org",
       "total": 0,
       "uuids": [],
@@ -2465,6 +2532,15 @@
       "first_url": "https://januszcasinopolska.com/",
       "first_scanned": "2026-10-20T18:24:38.091Z",
       "checked_at": 1795376323
+    },
+    {
+      "domain": "jenkins.1go-casinoonline-msk1.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "jenkins.cat-casino-lkr.top",
@@ -3233,6 +3309,15 @@
       "checked_at": 1795419383
     },
     {
+      "domain": "livetogelhariini.cc",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "local.casinox-irv.top",
       "total": 0,
       "uuids": [],
@@ -3240,6 +3325,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795728740
+    },
+    {
+      "domain": "localhost.1xslots-477.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "login.2513.casino",
@@ -3314,6 +3408,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794833499
+    },
+    {
+      "domain": "lslot888.com.ph",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "lucky77-com-slot88-bavj3.pages.dev",
@@ -3598,6 +3701,15 @@
       "checked_at": 1794833499
     },
     {
+      "domain": "marsbahiscasinom.online",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "marvelcasinos.es",
       "total": 0,
       "uuids": [],
@@ -3647,6 +3759,15 @@
       "scan_malicious": false,
       "scan_score": 0,
       "scan_scanned_at": 1796090226
+    },
+    {
+      "domain": "media.slotsess.net",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "megawin999slotcom.pages.dev",
@@ -4094,6 +4215,15 @@
       "checked_at": 1795419383
     },
     {
+      "domain": "nrrslotcar.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "ns2.1718.casino",
       "total": 0,
       "uuids": [],
@@ -4101,6 +4231,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795852040
+    },
+    {
+      "domain": "ns2.npm.2623.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "ntfllxxcasinorecensioni.com",
@@ -4655,6 +4794,15 @@
       "checked_at": 1796026618
     },
     {
+      "domain": "pokerdom-casino-shs.buzz",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "pokerstarscasino.bet.qa-dev-pr16150-fe.starsweb.io",
       "total": 0,
       "uuids": [],
@@ -4733,7 +4881,8 @@
       "first_uuid": "",
       "first_url": "",
       "first_scanned": "",
-      "checked_at": 1794744140
+      "checked_at": 1796371053,
+      "scan_pending_uuid": "01a2400b-6a30-774c-8854-1176e862aefb"
     },
     {
       "domain": "pulaujudivok.site",
@@ -5064,6 +5213,15 @@
       "checked_at": 1795595531
     },
     {
+      "domain": "settings.1xslotscasino569.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "shark-casino.es",
       "total": 0,
       "uuids": [],
@@ -5107,6 +5265,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795478097
+    },
+    {
+      "domain": "sitemaps.empireofslots.vip",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "slot-5000.cap.attractmode.org",
@@ -5233,6 +5400,32 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794655987
+    },
+    {
+      "domain": "slotsino.online",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053,
+      "scan_uuid": "01a2400a-a8b3-7502-811f-39bf873ccf95",
+      "scan_status": "done",
+      "scan_title": "NH88 Efesbetcasino342 – Link Vào Casino nh88.com Chính Thức | Đăng Ký +88K",
+      "scan_page_url": "https://m.efesbetcasino342.com/",
+      "scan_http_status": 200,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a2400a-a8b3-7502-811f-39bf873ccf95.png",
+      "scan_contacted": [
+        "m.efesbetcasino342.com",
+        "tk88index.cyou",
+        "region1.google-analytics.com",
+        "www.googletagmanager.com",
+        "slotsino.online"
+      ],
+      "scan_dom_snippet": "NH88 Efesbetcasino342 – Link Vào Casino nh88.com Chính Thức | Đăng Ký +88K Chuyển đến nội dung Trang Chủ Điều Khoản Bảo Mật Liên Hệ Khuyến Mãi Hướng Dẫn Kho Game Tổng Hợp Hợp Tác Đại Lý Đăng Ký +88K Đăng Nhập Đăng Ký +88K Đăng Nhập NH88 Trang Chủ – Link Vào Chính Thức | Đăng Ký +88K NH88 là nhà cái cá cược uy tín hàng đầu Châu Á , mang đến cho người chơi trải nghiệm đỉnh cao với cá cược thể thao, casino online, nổ hũ, bắn cá và game bài đổi thưởng . Giao diện hiện đại, tốc độ mượt mà và bảo mật SSL 256-bit giúp nền tảng luôn giữ vững vị thế top đầu. Tại đây , thành viên được hỗ trợ 24/7 , giao dịch nạp – rút siêu tốc trong 30 giây cùng tỷ lệ kèo cực hấp dẫn . Đặc biệt, người chơi mới đăng ký NH88 sẽ nhận ngay +88K miễn phí và hàng loạt khuyến mãi nạp lần đầu, hoàn trả và sự kiện VIP . Đăng ký NH88 Trang Chủ ngay hôm nay để tận hưởng cá cược minh bạch, an toàn , săn jackpot siêu khủng và trải nghiệm giải trí trực tuyến đỉnh cao trên mọi thiết bị! Những vấn đề nan giải thường gặp khi tham gia NH88? Link truy cập trang web bị chặn thì khắc phục như thế nào? Liên kết đăng nhập trang chủ bị chặn thường do chính sách của một số nhà cung cấp mạng hiện hành trong khu vực. Để giải quyết vấn đề này, bạn vui lòng sử dụng dịch vụ thay đổi DNS miễn phí trên tiện ích 1.1.1.1. Tạo sao tôi không thể cài đặt ứng dụng NH88 về điện thoại? Việc cài đặt app NH88 thất bại có thể xuất phát từ nhiều nguyên nhân khác nhau. Bao gồm version điện thoại cũ, không đủ dung lượng trống, kết nối mạng chập ch",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1796370797
     },
     {
       "domain": "slotskc.com",
@@ -5424,6 +5617,15 @@
       "checked_at": 1796090444
     },
     {
+      "domain": "tig-slotbr.net",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
+    },
+    {
       "domain": "tokyo88-zeus-olympus-gacor.pages.dev",
       "total": 1,
       "uuids": [
@@ -5568,6 +5770,15 @@
       "scan_malicious": false,
       "scan_score": 0,
       "scan_scanned_at": 1795851897
+    },
+    {
+      "domain": "uploads.cactus-casino543.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "user.vodka-casino-3zq.top",
@@ -5831,6 +6042,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795852040
+    },
+    {
+      "domain": "webdisk.batangtogel.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "webdisk.rtpmacau88.com",
@@ -6387,6 +6607,30 @@
       "checked_at": 1795419383
     },
     {
+      "domain": "www.jili365-casino.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053,
+      "scan_uuid": "01a2400c-7a77-73e9-93fc-f0a9ac5a6d2d",
+      "scan_status": "done",
+      "scan_title": "Jili365 | Up To ₱190 Bonus For New Players",
+      "scan_page_url": "https://jili365-casino.com/",
+      "scan_http_status": 200,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a2400c-7a77-73e9-93fc-f0a9ac5a6d2d.png",
+      "scan_contacted": [
+        "jili365-casino.com",
+        "static.cloudflareinsights.com",
+        "www.jili365-casino.com"
+      ],
+      "scan_dom_snippet": "Jili365 | Up To ₱190 Bonus For New Players Sign In Application Promotions Bonus Without Deposit Free Spins Promotion Promo Code Cash Out Overview Games Members Entry Register Today Members Entry Register Today Sign In Application Promotions Bonus Without Deposit Free Spins Promotion Promo Code Cash Out Overview Games Jili365 Jili365 Casino is an online gaming platform for eligible adults in the Philippines, combining slots, fish games, table games, live dealer tables and sports markets in one account. The service publishes mobile access, peso payments, account verification and round-the-clock assistance. Its stated regulatory credential is Malta Gaming Authority – License № MGA/B2C/123/2018, with bonus and withdrawal conditions controlled through the account terms. Premium play at Jili365 with 600+ games PLAY NOW The Jili365 ph platform centres its lobby on casino entertainment, with more than 600 games and live sports listed in published operator material. The catalogue covers reel-based games, fish-shooting titles, virtual cards, roulette, blackjack and dealer-led tables. Registration connects the same account to desktop browsers, Android devices and iOS devices. GCash, bank transfers, Visa, Mastercard and Skrill appear among the published payment choices, although the cashier determines availability for each transaction. Promotions include registration credits, deposit rewards, referral campaigns and rotating events. Bonus value depends on rollover rules, eligible games, m",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1796370910
+    },
+    {
       "domain": "www.judithbrownmeyersphotography.com",
       "total": 0,
       "uuids": [],
@@ -6433,6 +6677,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794922369
+    },
+    {
+      "domain": "www.kuyslotonline.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796371053
     },
     {
       "domain": "www.lajudicialcollege.com",
