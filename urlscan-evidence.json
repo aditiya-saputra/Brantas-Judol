@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1796456632,
+  "generated_at": 1796502622,
   "domains": [
     {
       "domain": "1vin-casino.ru",
@@ -80,6 +80,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1796026618
+    },
+    {
+      "domain": "admin-test.catcasino-wwy.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "afslotamp.com",
@@ -375,6 +384,37 @@
       "checked_at": 1796090444
     },
     {
+      "domain": "api-uat.2494.casino",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
+      "domain": "auto7slot24.pro",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622,
+      "scan_uuid": "01a247e2-da47-7488-bd73-ddfa6025b5c0",
+      "scan_status": "done",
+      "scan_title": "Attention Required! | Cloudflare",
+      "scan_page_url": "https://auto7slot24.pro/",
+      "scan_http_status": 403,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a247e2-da47-7488-bd73-ddfa6025b5c0.png",
+      "scan_contacted": [
+        "auto7slot24.pro"
+      ],
+      "scan_dom_snippet": "Attention Required! | Cloudflare Please enable cookies. Sorry, you have been blocked You are unable to access auto7slot24.pro Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. What can I do to resolve this? You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page. Cloudflare Ray ID: a655c8fe384a97e0 • Your IP: Click to reveal 138.199.15.177 • Performance & security by Cloudflare",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1796502395
+    },
+    {
       "domain": "avito.flames-casino.com",
       "total": 0,
       "uuids": [],
@@ -391,6 +431,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1796026618
+    },
+    {
+      "domain": "bandar99-x-gtatogel-023.bogdanganea.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "baper-slot-resmi.pages.dev",
@@ -620,6 +669,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794744140
+    },
+    {
+      "domain": "betting-widgets-static.7slots591.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "betzillocasino.ink",
@@ -1503,6 +1561,17 @@
       "checked_at": 1795288627
     },
     {
+      "domain": "data.1xcasinos.ru",
+      "total": 1,
+      "uuids": [
+        "01a18082-a939-70a7-b71a-1db5310c2a66"
+      ],
+      "first_uuid": "01a18082-a939-70a7-b71a-1db5310c2a66",
+      "first_url": "https://data.1xcasinos.ru/",
+      "first_scanned": "2026-10-28T03:16:58.271Z",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "database.1xslotscasino09k.ru",
       "total": 0,
       "uuids": [],
@@ -1763,6 +1832,15 @@
       "checked_at": 1795728740
     },
     {
+      "domain": "dragslot.net",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "dreamcasino.it",
       "total": 0,
       "uuids": [],
@@ -1963,6 +2041,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795288627
+    },
+    {
+      "domain": "epicbet-casino-norway-com.pages.dev",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "epicstar-casino.fun",
@@ -2577,6 +2664,15 @@
       "checked_at": 1794922369
     },
     {
+      "domain": "happyslot460.ph",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "hardrockcasinocard.com",
       "total": 0,
       "uuids": [],
@@ -2584,6 +2680,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794833499
+    },
+    {
+      "domain": "holyslot89.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "home.daddycasinos-site.ru",
@@ -2694,6 +2799,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795680899
+    },
+    {
+      "domain": "intranet.1xbet07-casino.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "intranet.catcasino-fmb.top",
@@ -3085,6 +3199,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794922369
+    },
+    {
+      "domain": "karhubetcasino.online",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "kasinoslots4.de",
@@ -3986,6 +4109,15 @@
       "checked_at": 1795007392
     },
     {
+      "domain": "maxwin88joss.online",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "maxwinm.com",
       "total": 1,
       "uuids": [
@@ -4273,6 +4405,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795680899
+    },
+    {
+      "domain": "nbet-mobile.gk88betslot.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "needforslots.cyou",
@@ -4979,6 +5120,15 @@
       "checked_at": 1795376323
     },
     {
+      "domain": "pay.cat-casino-top4.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "pay.www.1xcasino-stavka-i3.top",
       "total": 0,
       "uuids": [],
@@ -5208,6 +5358,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1794922369
+    },
+    {
+      "domain": "profile.riobetcasino-cnw.top",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "projects.7k7k7k01.casino",
@@ -5750,6 +5909,15 @@
       "checked_at": 1796417513
     },
     {
+      "domain": "slotable.fi",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "slotbet789.net",
       "total": 0,
       "uuids": [],
@@ -5793,6 +5961,17 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1796026618
+    },
+    {
+      "domain": "slotmachine.gratis",
+      "total": 1,
+      "uuids": [
+        "019d8da4-3e5c-700b-8cc6-5de8910c19ea"
+      ],
+      "first_uuid": "019d8da4-3e5c-700b-8cc6-5de8910c19ea",
+      "first_url": "https://www.slotmachine.gratis/restricted/",
+      "first_scanned": "2026-04-14T20:17:30.791Z",
+      "checked_at": 1796502622
     },
     {
       "domain": "slotmachinenearme.top",
@@ -5875,6 +6054,15 @@
       "checked_at": 1796417513
     },
     {
+      "domain": "slotsworldclub.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "slottica-chile-casino.pages.dev",
       "total": 0,
       "uuids": [],
@@ -5918,6 +6106,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1796282018
+    },
+    {
+      "domain": "solcasino3013.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "spaceslots-de.de",
@@ -6674,6 +6871,28 @@
       "scan_scanned_at": 1795376128
     },
     {
+      "domain": "workspace.rox-casino-poshory5.ru",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622,
+      "scan_uuid": "01a247e4-1b46-7582-8f8a-539b7f1a7c70",
+      "scan_status": "done",
+      "scan_title": "Error 502",
+      "scan_page_url": "https://workspace.rox-casino-poshory5.ru/",
+      "scan_http_status": 502,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a247e4-1b46-7582-8f8a-539b7f1a7c70.png",
+      "scan_contacted": [
+        "workspace.rox-casino-poshory5.ru"
+      ],
+      "scan_dom_snippet": "Error 502 502 - Bad Gateway . That’s an error. Looks like we have got an invalid response from the upstream server. That’s all we know.",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1796502477
+    },
+    {
       "domain": "workspace.vodkacasino2top.ru",
       "total": 0,
       "uuids": [],
@@ -6817,6 +7036,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1796026618
+    },
+    {
+      "domain": "www.betslot789.net",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "www.bizzo-casino-australia.com",
@@ -7189,6 +7417,15 @@
       "checked_at": 1795179577
     },
     {
+      "domain": "www.lavcasino.online",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
+    },
+    {
       "domain": "www.lemoncasino-poland.eu",
       "total": 0,
       "uuids": [],
@@ -7512,6 +7749,31 @@
       "checked_at": 1794922369
     },
     {
+      "domain": "www.slotjogo1.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622,
+      "scan_uuid": "01a247e3-70a2-75d4-be39-fd9fbcecf0ca",
+      "scan_status": "done",
+      "scan_page_url": "https://www.slotjogo1.com/lander",
+      "scan_http_status": 200,
+      "scan_screenshot": "https://urlscan.io/screenshots/01a247e3-70a2-75d4-be39-fd9fbcecf0ca.png",
+      "scan_contacted": [
+        "widget.trustpilot.com",
+        "img1.wsimg.com",
+        "web-api.aws.parking.godaddy.com",
+        "csp.secureserver.net",
+        "www.slotjogo1.com"
+      ],
+      "scan_dom_snippet": "slotjogo1.com is available on GoDaddy Auctions. Get This Domain Related Searches slot jogo Copyright © 1999-2026 GoDaddy, LLC. All rights reserved. Privacy Policy Disclaimer: References to any specific company, product or services on this Site are not controlled by GoDaddy.com LLC and do not constitute or imply its association with or endorsement of third party advertisers.",
+      "scan_malicious": false,
+      "scan_score": 0,
+      "scan_scanned_at": 1796502439
+    },
+    {
       "domain": "www.slotsitesuk.com",
       "total": 0,
       "uuids": [],
@@ -7519,6 +7781,15 @@
       "first_url": "",
       "first_scanned": "",
       "checked_at": 1795514021
+    },
+    {
+      "domain": "www.slotsmagic-official24.com",
+      "total": 0,
+      "uuids": [],
+      "first_uuid": "",
+      "first_url": "",
+      "first_scanned": "",
+      "checked_at": 1796502622
     },
     {
       "domain": "www.staging.bookofdeadslot-online.ru",
